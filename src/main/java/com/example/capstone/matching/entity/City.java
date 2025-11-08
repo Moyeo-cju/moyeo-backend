@@ -64,6 +64,8 @@ public enum City {
     GWANGJU_SI,
     PAJU_SI,
     GWANGMYEONG_SI,  // 추가
+    GIMPO_SI, // 추가
+    YEOJU_SI, // 추가
 
     // 강원도
     CHUNCHEON_SI,
@@ -90,6 +92,7 @@ public enum City {
     BUYEO_GUN, // 오타 수정
     HONGSEONG_GUN,
     GYERYONG_SI, // 추가
+    BORYEONG_SI, // 추가
 
     // 전라북도
     JEONJU_SI,
@@ -107,6 +110,7 @@ public enum City {
     GWANGYANG_SI,
     HAENAM_GUN,
     JANGHEUNG_GUN, // 추가
+    NAJU_SI, // 추가
 
     // 경상북도
     POHANG_SI,
@@ -130,5 +134,6 @@ public enum City {
     GEOJE_SI,
     SACHEON_SI,
     NAMHAE_GUN,
-    CHANGNYEONG_GUN // 추가
+    CHANGNYEONG_GUN, // 추가
+    TONGYEONG_SI // 추가
 }
